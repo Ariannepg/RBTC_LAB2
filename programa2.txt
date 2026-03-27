@@ -1,0 +1,6 @@
+ Program
+   Robot Program
+     var_1≔digital_out[0]
+     Popup: El control va a ser compartido con un controlador externo después de 5 segundos de oprimir la confirmación
+     Wait: 5.0
+     Control by 192.168.56.1

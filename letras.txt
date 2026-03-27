@@ -1,0 +1,32 @@
+ Program
+   Robot Program
+     Popup: A
+     MoveJ
+       Waypoint_1
+       Waypoint_2
+       Waypoint_3
+       Waypoint_4
+       Waypoint_5
+       Waypoint_6
+     Popup: P
+     MoveJ
+       Waypoint_11
+       Waypoint_10
+       Waypoint_9
+       Waypoint_8
+       Waypoint_7
+     Popup: S
+     MoveJ
+       Waypoint_13
+       Waypoint_12
+       Waypoint_14
+       Waypoint_15
+       Waypoint_16
+       Waypoint_17
+     Popup: P
+     MoveJ
+       Waypoint_18
+       Waypoint_19
+       Waypoint_20
+       Waypoint_21
+       Waypoint_22
